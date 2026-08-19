@@ -1,0 +1,24 @@
+{
+  "name": "cross-site-fleet-visibility",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cross-site fleet visibility: one rollup, one report, one alert path across every site.",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.2",
+    "@types/supertest": "^6.0.2",
+    "supertest": "^7.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
